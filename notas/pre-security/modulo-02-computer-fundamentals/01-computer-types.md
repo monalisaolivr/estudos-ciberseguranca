@@ -1,5 +1,5 @@
 Data: 06/12/2026
-Trilha: (Pre Security ou Cyber Security 101)
+Trilha: (Pre Security)
 
 ## O que aprendi
 - Todas as peças tem seu lugar certo na Motherboard para que o funcionamento de certo;
