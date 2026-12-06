@@ -4,4 +4,5 @@
 
 | Nº | Sala | Data | Revisar? |
 |----|------|------|----------|
-| 02 | [Inside a Computer System](pre-security/modulo-02-computer-fundamentals/02-inside-a-computer-system.md) | 05/12/2026 | sim |
+| 01 | [Inside a Computer System](pre-security/modulo-02-computer-fundamentals/02-inside-a-computer-system.md) | 05/12/2026 | sim |
+| 02 | Computer Types | | bloqueada (Premium) |
